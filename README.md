@@ -4,9 +4,17 @@
 
 E-Commerce Website is a responsive online shopping application developed using React.js. It allows users to browse products, search for items, filter products by category, view product details, and manage their shopping cart.
 
+## 🌐 Live Demo
+
+**[Visit E-Commerce Website](https://sanarajini.github.io/ecommerce-website/)**
+
+## 💻 GitHub Repository
+
+**[View Source Code](https://github.com/sanarajini/ecommerce-website)**
+
 ## ✨ Features
 
-- 🛒 Display products using Fake Store API.
+- 🛒 Display products dynamically using Fake Store API.
 - 🔍 Search products by name.
 - 📂 Filter products by category.
 - ↕️ Sort products.
@@ -14,7 +22,7 @@ E-Commerce Website is a responsive online shopping application developed using R
 - ➕ Add products to shopping cart.
 - ➖ Update and remove cart items.
 - 💰 Calculate total cart price.
-- 💾 Store cart information using Local Storage.
+- 💾 Save cart information using Local Storage.
 - 📱 Responsive and user-friendly interface.
 
 ## 🛠️ Technologies Used
@@ -68,25 +76,17 @@ npm install
 npm run dev
 ```
 
-### 5. Open in browser
-
-Visit:
-
-```text
-http://localhost:5173/
-```
+Open the local URL displayed in your terminal.
 
 ## 🌐 API Integration
 
-**Fake Store API**
-
-https://fakestoreapi.com/
+**Fake Store API:** https://fakestoreapi.com/
 
 The application uses this API to retrieve product information and display products dynamically.
 
 ## 🎯 Project Objective
 
-The objective of this project is to develop an interactive E-Commerce application and gain practical experience in React.js, API integration, component-based development, state management, and shopping cart functionality.
+To develop an interactive E-Commerce application and gain practical experience in React.js, API integration, component-based development, state management, and shopping cart functionality.
 
 ## 👩‍💻 Developed By
 
