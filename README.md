@@ -1,41 +1,29 @@
-# 🛍️ E-Commerce Website
+# E-Commerce Website
 
-## 📌 Project Overview
+A responsive E-Commerce web application built using React and Vite. Users can browse products, search and filter items, view product details, and manage their shopping cart.
 
-E-Commerce Website is a responsive online shopping application developed using React.js. It allows users to browse products, search for items, filter products by category, view product details, and manage their shopping cart.
+## Live Demo
 
-<<<<<<< HEAD
-## 🌐 Live Demo
+https://sanarajini.github.io/ecommerce-website/
 
-**[Visit E-Commerce Website](https://sanarajini.github.io/ecommerce-website/)**
+## GitHub Repository
 
-## 💻 GitHub Repository
+https://github.com/sanarajini/ecommerce-website
 
-**[View Source Code](https://github.com/sanarajini/ecommerce-website)**
+## Features
 
-## ✨ Features
+- Display products using Fake Store API
+- Search products by name
+- Filter products by category
+- Sort products by price
+- View individual product details
+- Add products to shopping cart
+- Remove products from cart
+- Update cart quantities
+- Save cart data using LocalStorage
+- Responsive user interface
 
-- 🛒 Display products dynamically using Fake Store API.
-=======
-## ✨ Features
-
-- 🛒 Display products using Fake Store API.
->>>>>>> 58d4990 (Fix GitHub Pages deployment)
-- 🔍 Search products by name.
-- 📂 Filter products by category.
-- ↕️ Sort products.
-- 📦 View product details.
-- ➕ Add products to shopping cart.
-- ➖ Update and remove cart items.
-- 💰 Calculate total cart price.
-<<<<<<< HEAD
-- 💾 Save cart information using Local Storage.
-=======
-- 💾 Store cart information using Local Storage.
->>>>>>> 58d4990 (Fix GitHub Pages deployment)
-- 📱 Responsive and user-friendly interface.
-
-## 🛠️ Technologies Used
+## Technologies Used
 
 - React.js
 - JavaScript
@@ -43,89 +31,52 @@ E-Commerce Website is a responsive online shopping application developed using R
 - CSS3
 - Vite
 - Fake Store API
-- Browser Local Storage
+- Git and GitHub
 
-## 📂 Project Structure
+## Installation and Setup
 
-```text
-ecommerce-website/
-├── public/
-├── src/
-│   ├── components/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── index.css
-├── index.html
-├── package.json
-└── vite.config.js
-```
+1. Clone the repository:
 
-## 🚀 Installation and Setup
+   ```bash
+   git clone https://github.com/sanarajini/ecommerce-website.git
+   ```
 
-### 1. Clone the repository
+2. Open the project folder:
 
-```bash
-git clone https://github.com/sanarajini/ecommerce-website.git
-```
+   ```bash
+   cd ecommerce-website
+   ```
 
-### 2. Navigate to the project folder
+3. Install dependencies:
 
-```bash
-cd ecommerce-website
-```
+   ```bash
+   npm install
+   ```
 
-### 3. Install dependencies
+4. Start the development server:
 
-```bash
-npm install
-```
+   ```bash
+   npm run dev
+   ```
 
-### 4. Start the development server
+5. Open the local URL shown in your terminal.
+
+## Build for Production
 
 ```bash
-npm run dev
+npm run build
 ```
 
-<<<<<<< HEAD
-Open the local URL displayed in your terminal.
+## Deployment
 
-## 🌐 API Integration
+This project is deployed using GitHub Pages and GitHub Actions.
 
-**Fake Store API:** https://fakestoreapi.com/
-=======
-### 5. Open in browser
-
-Visit:
-
-```text
-http://localhost:5173/
-```
-
-## 🌐 API Integration
-
-**Fake Store API**
-
-https://fakestoreapi.com/
->>>>>>> 58d4990 (Fix GitHub Pages deployment)
-
-The application uses this API to retrieve product information and display products dynamically.
-
-## 🎯 Project Objective
-
-<<<<<<< HEAD
-To develop an interactive E-Commerce application and gain practical experience in React.js, API integration, component-based development, state management, and shopping cart functionality.
-=======
-The objective of this project is to develop an interactive E-Commerce application and gain practical experience in React.js, API integration, component-based development, state management, and shopping cart functionality.
->>>>>>> 58d4990 (Fix GitHub Pages deployment)
-
-## 👩‍💻 Developed By
+## Author
 
 **Sana Rajini**
 
-## 📄 License
+GitHub: https://github.com/sanarajini
 
-<<<<<<< HEAD
-This project is developed for educational purposes.
-=======
-This project is developed for educational purposes.
->>>>>>> 58d4990 (Fix GitHub Pages deployment)
+---
+
+⭐ If you like this project, consider giving it a star on GitHub!
